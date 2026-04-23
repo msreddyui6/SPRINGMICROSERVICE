@@ -2,6 +2,10 @@ package com.capmtrainings.springmicroservice.entities;
 
 import java.util.Date;
 
+import org.springframework.context.annotation.Scope;
+import org.springframework.stereotype.Component;
+@Component
+@Scope("prototype")
 public class Vendor {
 
     private String code;
@@ -97,6 +101,11 @@ public class Vendor {
         this.regDate = regDate;
     }
     private Date regDate;
+
+    public void setCode(Object code2) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'setCode'");
+    }
 
 
 }
